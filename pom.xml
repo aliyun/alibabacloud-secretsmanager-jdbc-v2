@@ -88,7 +88,7 @@ http://www.aliyun.com</description>
     <dependency>
       <groupId>org.springframework</groupId>
       <artifactId>spring-context</artifactId>
-      <version>5.2.9.RELEASE</version>
+      <version>6.1.20</version>
       <scope>test</scope>
     </dependency>
     <dependency>
