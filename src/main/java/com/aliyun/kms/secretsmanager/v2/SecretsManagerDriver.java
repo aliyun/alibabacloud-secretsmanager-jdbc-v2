@@ -152,7 +152,7 @@ public abstract class SecretsManagerDriver implements Driver {
         }
         String userKey = info.getProperty(Constants.PROPERTY_NAME_KEY_USER);
         if (userKey != null) {
-            return connectWithSecret(unwrappedUrl, userKey);
+            return connectWithSecret(unwrappedUrl, userKey, info);
         }
         return getWrappedDriver().connect(unwrappedUrl, info);
     }
@@ -164,9 +164,9 @@ public abstract class SecretsManagerDriver implements Driver {
         return url.replaceFirst(SCHEMA, "jdbc");
     }
 
-    private Connection connectWithSecret(String url, String userKey) throws SQLException {
+    private Connection connectWithSecret(String url, String userKey, Properties callerInfo) throws SQLException {
         int retryTimes = 0;
-        Properties info = new Properties();
+        Properties info = callerInfo == null ? new Properties() : (Properties) callerInfo.clone();
         SQLException lastSQLException = null;
         while (retryTimes++ <= LIMIT_RETRY_TIMES) {
             try {

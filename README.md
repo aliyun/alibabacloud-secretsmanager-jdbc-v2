@@ -86,7 +86,7 @@ The recommended way to use the Alibaba Cloud Secrets Manager JDBC Client for Jav
 <dependency>
       <groupId>com.aliyun</groupId>
       <artifactId>alibabacloud-secretsmanager-jdbc-v2</artifactId>
-      <version>2.0.0</version>
+      <version>2.0.1</version>
 </dependency>
 ```
 

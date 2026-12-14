@@ -7,7 +7,7 @@
   <groupId>com.aliyun</groupId>
   <artifactId>alibabacloud-secretsmanager-jdbc-v2</artifactId>
   <packaging>jar</packaging>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
   <name>alibabacloud-secretsmanager-jdbc-v2</name>
 
   <url>http://www.aliyun.com</url>
@@ -31,7 +31,7 @@ http://www.aliyun.com</description>
     <dependency>
       <groupId>com.aliyun</groupId>
       <artifactId>alibabacloud-secretsmanager-client-v2</artifactId>
-      <version>2.0.0</version>
+      <version>2.0.3</version>
     </dependency>
     <dependency>
       <groupId>com.google.code.gson</groupId>
