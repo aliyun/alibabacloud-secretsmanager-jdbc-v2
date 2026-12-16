@@ -87,7 +87,7 @@ public class SecretManagerJDBCRetrySample {
 <dependency>
       <groupId>com.aliyun</groupId>
       <artifactId>alibabacloud-secretsmanager-jdbc-v2</artifactId>
-      <version>2.0.1</version>
+      <version>2.0.2</version>
 </dependency>
 ```
 
